@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        th, td {
+            border: 1px solid black
+        
+        }
+
+        tfoot {
+            background-color: brown;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tabelas</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Cor</th>
+                <th>Quantidade</th>
+                <th>Preço</th>
+                <th>Black Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Camisa</td>
+                <td>Preta</td>
+                <td>2</td>
+                <td>R$5,00</td>
+                <td rowspan="2">Não</td>
+            </tr>
+            <tr>
+                <td>Bermuda</td>
+                <td>Azul</td>
+                <td>5</td>
+                <td>R$12,00</td>
+            </tr>
+            <tr>
+                <td>Camiseta</td>
+                <td>Verde</td>
+                <td>3</td>
+                <td>R$7,00</td>
+                <td>Sim</td>
+            </tr>
+        </tbody>
+        
+        <tfoot>
+            <tr>
+                <td colspan="4">Total</td>
+                <td>R$24,00</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
